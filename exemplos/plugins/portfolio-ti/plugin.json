@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "portfolio-ti",
+  "version": "0.1.0",
+  "description": "Transforma projetos de TI em cases de portfólio e rascunhos para o LinkedIn.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Portfólio de TI",
+        "shortDescription": "Cases técnicos e rascunhos para o LinkedIn.",
+        "category": "Productivity",
+        "defaultPrompt": ["Transforme um relatório técnico fictício em um case de portfólio e um rascunho para o LinkedIn."]
+      }
+    }
+  }
+}

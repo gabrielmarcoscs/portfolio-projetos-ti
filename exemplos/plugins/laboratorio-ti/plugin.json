@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "laboratorio-ti",
+  "version": "0.1.0",
+  "description": "Prepara demonstrações de projetos de ERP, relatórios SQL e inventário com dados fictícios.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Laboratório de TI",
+        "shortDescription": "Demonstrações de ERP, SQL e inventário.",
+        "category": "Developer Tools",
+        "defaultPrompt": ["Monte uma demonstração do inventário de coletores com dados fictícios e mostre como identificar inconsistências."]
+      }
+    }
+  }
+}
